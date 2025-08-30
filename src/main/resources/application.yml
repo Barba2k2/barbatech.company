@@ -1,0 +1,16 @@
+app:
+  github:
+    token: ${GITHUB_TOKEN:}
+    defaultScope: me
+    org: ""
+    user: ""
+    excludeMerges: true
+    gapMinutes: 90
+    minSessionMinutes: 15
+    maxSessionHours: 8
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
